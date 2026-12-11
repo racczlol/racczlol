@@ -1,5 +1,5 @@
 {
- "key": "ad354dfd",
+ "key": "6550647e",
  "stars": 0,
  "contributions": 17,
  "repos": 9,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
